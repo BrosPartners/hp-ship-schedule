@@ -1,11 +1,11 @@
 {
   "empty_days": [],
   "start_date": "2023-01-01",
-  "last_plan_date": "2026-12-12",
-  "last_crawled_at": "2026-12-11 22:30:06.265785",
-  "row_count": 245210,
-  "days_covered": 1442,
-  "days_expected": 1441,
+  "last_plan_date": "2026-12-13",
+  "last_crawled_at": "2026-12-12 22:30:06.558113",
+  "row_count": 245714,
+  "days_covered": 1443,
+  "days_expected": 1442,
   "missing_days": [],
   "partitions": [
     "ship_plan_2023-01.parquet",
