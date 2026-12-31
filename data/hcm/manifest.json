@@ -1,11 +1,11 @@
 {
   "empty_days": [],
   "start_date": "2023-01-01",
-  "last_plan_date": "2026-12-31",
-  "last_crawled_at": "2026-12-30 22:30:07.295355",
-  "row_count": 254867,
-  "days_covered": 1461,
-  "days_expected": 1460,
+  "last_plan_date": "2027-01-01",
+  "last_crawled_at": "2026-12-31 22:30:06.069567",
+  "row_count": 255411,
+  "days_covered": 1462,
+  "days_expected": 1461,
   "missing_days": [],
   "partitions": [
     "ship_plan_2023-01.parquet",
@@ -55,6 +55,7 @@
     "ship_plan_2026-09.parquet",
     "ship_plan_2026-10.parquet",
     "ship_plan_2026-11.parquet",
-    "ship_plan_2026-12.parquet"
+    "ship_plan_2026-12.parquet",
+    "ship_plan_2027-01.parquet"
   ]
 }
